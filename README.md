@@ -59,7 +59,7 @@ MongoDB
 ```
 1. Clone the repository
 ```bash
-git clone [https://github.com/yourusername/ai-task-manager.git](https://github.com/yourusername/ai-task-manager.git)
+git clone https://github.com/priyanshu9451/AI-VOICE-AGENT.git
 cd ai-task-manager
 ```
 2. Install dependencies
